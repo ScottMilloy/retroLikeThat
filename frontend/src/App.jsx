@@ -74,7 +74,7 @@ function App() {
               <progress className="nes-progress is-primary" value={42} max="100"></progress>
               
               <p><span className="nes-text is-error">TEMP:</span> {stats.temp}</p>
-              <p><span className="nes-text is-warning">UPTIME:</span> {stats.uptime}</p>
+              <p><span className="nes-text is-warning">UPTIME:</span> {stats.hours}</p>
             </div>
           </section>
 
